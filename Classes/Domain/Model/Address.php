@@ -31,6 +31,10 @@ class Address extends \FriendsOfTYPO3\TtAddress\Domain\Model\Address
      */
     protected $categoriesX;
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> bb0fe686d162e24698f375b0a1e372167098a736
 	/**
 	 * mapicon
 	 * 
