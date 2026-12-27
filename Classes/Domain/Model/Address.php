@@ -32,14 +32,6 @@ class Address extends \FriendsOfTYPO3\TtAddress\Domain\Model\Address
     protected $categoriesX;
 
 
-    /**
-     * name
-     * 
-     * @var string
-     */
-    protected string $name = '';
-
-
 	/**
 	 * mapicon
 	 * 
