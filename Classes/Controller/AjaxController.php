@@ -22,6 +22,17 @@ use WSR\Myttaddressmap\Domain\Repository\CategoryRepository;
 use TYPO3\CMS\Core\Site\Entity\Site;
 use TYPO3\CMS\Core\Site\Entity\SiteLanguage;
 
+/***
+ *
+ * This file is part of the "myttaddressmap" Extension for TYPO3 CMS.
+ *
+ * For the full copyright and license information, please read the
+ * LICENSE.txt file that was distributed with this source code.
+ *
+ *  (c) 2018 - 2026 Joachim Ruhs <postmaster@joachim-ruhs.de>, Web Services Ruhs
+ *
+ ***/
+
 /**
  * AJAX/eIDx controller for myttaddressmap.
  *

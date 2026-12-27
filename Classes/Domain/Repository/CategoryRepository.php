@@ -45,10 +45,24 @@ class CategoryRepository {
 			)
 		)			
 		->andWhere($queryBuilder->expr()->and(
-				$queryBuilder->expr()->and(
-					$queryBuilder->expr()->eq('sys_language_uid', $queryBuilder->createNamedParameter($sys_language_uid, Connection::PARAM_INT))
-				),
-				$queryBuilder->expr()->and(
+//				$queryBuilder->expr()->and(
+//					$queryBuilder->expr()->eq('sys_language_uid', $queryBuilder->createNamedParameter($sys_language_uid, Connection::PARAM_INT))
+//				),
+
+                $queryBuilder->expr()->and(
+                    $queryBuilder->expr()->or(
+                        $queryBuilder->expr()->in(
+                            'sys_language_uid',
+                            $queryBuilder->createNamedParameter($sys_language_uid, Connection::PARAM_INT)
+                            ),
+                        $queryBuilder->expr()->eq(
+                            'sys_language_uid',
+                            $queryBuilder->createNamedParameter(-1, Connection::PARAM_INT)
+                        )
+                    )
+                ),
+
+                $queryBuilder->expr()->and(
 					$queryBuilder->expr()->eq('hidden', $queryBuilder->createNamedParameter(0, Connection::PARAM_INT))
 				),
 				$queryBuilder->expr()->and(

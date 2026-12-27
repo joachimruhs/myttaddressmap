@@ -25,7 +25,7 @@ settings:
     category: Myttaddressmap.templates
     description: 'Path to templates root'
     type: string
-    default: 'EXT:myttaddressmap/Resources/Private/Templates222/'
+    default: 'EXT:myttaddressmap/Resources/Private/Templates/'
 
 #  Myttaddressmap.partialRootPath:
   plugin.tx_myttaddressmap.view.partialRootPath:
